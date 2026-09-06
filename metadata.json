@@ -1,0 +1,6 @@
+{
+  "name": "3-Way Media Auditor",
+  "description": "Audit local drives, YouTube, and Facebook Reels to match 9:16 cropped social clips back to 16:9 raw widescreen masters and generate Kdenlive restoration timelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
